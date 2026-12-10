@@ -11,7 +11,7 @@ w('_polymod_meta.json', {
     'title': "WORLDS FUNKIN': Glubbb Week",
     'description': "Glubbb from WORLDS (by Alejandro Jack & Poio) vs Boyfriend in the forest, and his friend Leafy.exe in the finale. 4 songs: Glubbb Glubbb, Nose to Nose, Almond Water, Glubbb Nation (you play Glubbb vs Leafy.exe, BF watches from the back, creepy stage). Every song has Easy/Normal/Hard plus an Erect variation with Erect and NIGHTMARE.",
     'contributors': [{'name': 'Alejandro Jack', 'role': 'Glubbb design and drawings'}, {'name': 'Poio', 'role': 'WORLDS co-creator'}],
-    'homepage': 'https://github.com/alejack77/worlds-funkin',
+    'homepage': 'https://github.com/laszloprime/worlds-funkin',
     'api_version': '0.8.0', 'mod_version': '5.0.0', 'license': 'All rights reserved (Glubbb and WORLDS art); Boyfriend/GF are the base game\'s',
 })
 

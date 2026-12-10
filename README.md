@@ -1,6 +1,6 @@
 # WORLDS FUNKIN' — Glubbb Week
 
-A Friday Night Funkin'-style rhythm mod for [WORLDS](https://alejack77.github.io/worlds-game/), made for Alejandro Jack.
+A Friday Night Funkin'-style rhythm mod for [WORLDS](https://laszloprime.github.io/worlds-game/), made for Alejandro Jack.
 Runs in any browser (keyboard or iPad/phone touch). All music, charts and code are original; inspired by the feel of the
 "Sonic Jam" FNF mod but none of its assets, music or code are used.
 
